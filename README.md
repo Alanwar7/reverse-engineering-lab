@@ -29,8 +29,12 @@ reverse-engineering-lab/
 └── reports/
     ├── templates/
     │   └── analysis-template.md
-    └── covid-19/
+    ├── covid-19/
+    │   ├── analysis.md
+    │   └── screenshots/
+    └── goth-house/
         ├── analysis.md
+        ├── code/
         └── screenshots/
 ```
 
@@ -40,16 +44,8 @@ Create one folder per sample or challenge under `reports/`. Give each folder an 
 
 | Project | Format / architecture | Focus | Status |
 |---|---|---|---|
+| [goth-house](reports/goth-house/analysis.md) | 64-bit ELF | SHA-256 analysis, rolling XOR reversal, secret-key recovery using C and Python | Complete |
 | [covid-19](reports/covid-19/analysis.md) | 64-bit ELF | Static analysis of ransomware-like behavior | Initial static analysis |
-
-## Adding a new analysis
-
-1. Create a folder: `reports/<sample-name>/`.
-2. Copy `reports/templates/analysis-template.md` into it as `analysis.md`.
-3. Add relevant, safely redacted screenshots to `screenshots/`.
-4. Record the sample's SHA-256 hash and analysis environment.
-5. Separate observed facts from hypotheses and unverified behavior.
-6. Update the Reports table above.
 
 ## Safety and responsible handling
 
